@@ -14,7 +14,7 @@ if (location.hash==='#projects'||location.hash.startsWith('#pod/')) location.rep
 if (location.hash==='#skills') location.replace('#experience');
 try{if(localStorage.skyTheme==='light')document.documentElement.dataset.theme='light'}catch{}
 </script>
-<link rel="stylesheet" href="studio/style.css?v=20261221-career">
+<link rel="stylesheet" href="studio/style.css">
 <script defer src="studio/main.js"></script>
 <script defer src="studio/lights.js"></script>
 <script defer src="studio/fireflies.js"></script>
@@ -89,96 +89,21 @@ try{if(localStorage.skyTheme==='light')document.documentElement.dataset.theme='l
 </section>
 </div>
 
-<section id="experience" class="record" aria-labelledby="career-heading">
-  <div class="section-header"><h2 id="career-heading">Experience</h2></div>
-  <article class="employer">
-    <div class="company">
-      <h3 class="title">Cisco Systems</h3>
-      <p>Nov 2018 – Present</p>
-      <p>San Francisco Bay Area, CA</p>
-    </div>
-    <div class="positions">
-      <section>
-        <p class="period">Jul 2026 – Present</p>
-        <h4>AI Research Engineer</h4>
-        <p class="discipline">Cost &amp; Efficiency Lead · Circuit and MyAgent</p>
-        <p>I lead model selection and cost optimization for Cisco’s enterprise AI platform. I test when a lower-cost or open-source model can handle a task and when to pass the work to a more capable model.</p>
-        <p>To qualify a faster, less expensive model for MyAgent’s launch, I evaluated <strong>1,400+ workflows across 70,651 trials</strong> and 828,206 agent steps. The agents used live MCP tools. I injected failures and measured quality, latency and cost on each run.</p>
-        <p>I turned that evaluation into a shared platform with FastAPI, a PostgreSQL job queue, live monitoring in React and Superset dashboards. I run paired experiments with identical prompts, tools and scoring to compare models on short tasks, long workflows and extended conversations.</p>
-      </section>
-      <section>
-        <p class="period">Nov 2024 – Jun 2026</p>
-        <h4>Software Architect</h4>
-        <p class="discipline">Enterprise Healthcare AI · AssessmentX AI</p>
-        <p>I led the architecture of AssessmentX AI, a platform that helped teams search documents and application data, check answers against sources and analyze data across <strong>40+ hospital systems and 400+ assessment projects</strong>.</p>
-        <p>I built a LangGraph SDK for three production agents. Teams could define skills, validate outputs and set retry limits. A supervisor ran specialist agents in parallel, saving <strong>40–50 hours of research per engagement</strong>.</p>
-        <p>I combined vector search and BM25 with rank fusion and reranking. A planner chose between cited answers, MongoDB queries and multi-step analysis in one model call, down from about three.</p>
-        <p>I built a tool that turned Markdown specifications into Python assessments. Static checks, human approval and sandboxed execution cut delivery time for a new assessment type from <strong>about four weeks to 25 minutes</strong>.</p>
-        <p>I added self-hosted, HIPAA-aware tracing, cost tracking and automated answer scoring, saving about $20,000 a year in internal charges. I also built developer tools across multiple IDEs, including an encrypted secrets vault, an MCP server and roughly 55 reusable skills.</p>
-      </section>
-      <section>
-        <p class="period">Sep 2022 – Nov 2024</p>
-        <h4>Software Consulting Engineer IV</h4>
-        <p class="discipline">CX Healthcare · Healthcare Assessment Platform</p>
-        <p>With a small team, I built a platform that automated weeks of assessment work for healthcare and life sciences customers. It imported specifications and HIMSS scores, calculated results and generated dashboards, recommendations, Word reports and PowerPoint presentations in minutes.</p>
-        <p>I led delivery across Java 21 and Spring Boot microservices, Python and Angular. We built a shared scoring model that accounted for each customer’s priorities. I moved services from Flask to FastAPI, centralized secrets in AWS Secrets Manager and strengthened OAuth and content security controls.</p>
-      </section>
-      <section>
-        <p class="period">Feb 2022 – Sep 2022</p>
-        <h4>Software Consulting Engineer IV</h4>
-        <p class="discipline">AppDynamics · Customer Engineering</p>
-        <p>I worked directly with enterprise customers in telecom, distribution and travel. I mapped their application architectures, agreed on performance indicators with engineering leaders and turned executives’ monitoring goals into engineering requirements and custom AppDynamics plugins.</p>
-        <p>I earned a top-quartile bonus and a formal recommendation from the engineering lead.</p>
-      </section>
-      <section>
-        <p class="period">Nov 2018 – Feb 2022</p>
-        <h4>Software Consulting Engineer III to IV</h4>
-        <p class="discipline">CX Collaboration · Collaboration Workflow Manager</p>
-        <p>I led engineering for a provisioning platform used by a major U.S. bank and a global technology company. I owned the data extraction and aggregation services and led cluster consolidation, data migration and customer rollouts.</p>
-        <p>I also built a real-time Webex Contact Center dashboard with Angular, Spring Cloud and MongoDB. Cisco promoted me to Engineer IV in April 2021.</p>
-      </section>
-    </div>
-  </article>
-  <article class="employer">
-    <div class="company">
-      <h3 class="title">Infosys Limited</h3>
-      <p>Aug 2011 – Nov 2018</p>
-      <p>Bangalore and the San Francisco Bay Area</p>
-    </div>
-    <div class="positions">
-      <section>
-        <p class="period">2017 – 2018 · San Francisco Bay Area</p>
-        <h4>Full-Stack Engineer</h4>
-        <p class="discipline">Custom Application Development &amp; Integrations</p>
-        <p>After moving to the U.S., I took ownership of usability improvements for a global bank’s provisioning platform. I redesigned the entire interface and built the log management system. I later led the transition from a monolith to microservices for a U.S. technology client.</p>
-      </section>
-      <section>
-        <p class="period">2011 – 2017 · Bangalore</p>
-        <h4>Backend and Systems Engineer</h4>
-        <p class="discipline">Enterprise provisioning for a global bank</p>
-        <p>I built the workflow automation for a bank’s provisioning platform using Java, jBPM and Spring REST and SOAP APIs. The platform processed <strong>more than 500,000 requests in five years</strong>. I earned two promotions before relocating to the U.S. in 2017.</p>
-      </section>
-    </div>
-  </article>
+<section id="experience" class="details">
+<h2>Experience</h2>
+<div class="timeline">
+<article><h3>Cisco</h3><small>Nov 2018 – Present</small>
+<p>I evaluate models for enterprise agents, comparing how they handle short tasks, extended conversations and multi-step workflows. I look at cost and latency alongside task completion.</p>
+<p>Previously, I led the architecture of a healthcare AI platform that combined document search, answers with citations and multi-agent analysis. At AppDynamics, I helped customers bring application monitoring into production.</p></article>
+<article><h3>Infosys</h3><small>Aug 2011 – Nov 2018</small><p>I started my career building enterprise software at Infosys.</p></article>
+</div>
 </section>
-
-<section id="education" class="record" aria-labelledby="education-heading">
-  <div class="section-header"><h2 id="education-heading">Education</h2></div>
-  <div class="degrees">
-    <article>
-      <p class="period">Dec 2024</p>
-      <h3 class="title">Georgia Tech</h3>
-      <p class="discipline">M.S. in Computer Science</p>
-      <p>Specialization in Artificial Intelligence</p>
-      <p>Georgia Institute of Technology · Atlanta, GA (online)</p>
-    </article>
-    <article>
-      <p class="period">Jan 2011</p>
-      <h3 class="title">Punjabi University</h3>
-      <p class="discipline">B.Tech. in Electronics and Communications Engineering</p>
-      <p>Patiala, Punjab, India</p>
-    </article>
-  </div>
+<section id="education" class="details">
+<h2>Education</h2>
+<div class="timeline">
+<article><h3>Georgia Tech</h3><small>Dec 2024</small><p>M.S. in Computer Science, specializing in artificial intelligence</p></article>
+<article><h3>Punjabi University, Patiala</h3><small>Jan 2011</small><p>B.Tech. in Electronics and Communications Engineering</p></article>
+</div>
 </section>
 <section id="contact" class="details">
 <h2>Contact</h2>
@@ -190,4 +115,3 @@ try{if(localStorage.skyTheme==='light')document.documentElement.dataset.theme='l
 <footer class="wrap"><span>© 2026 Kartik Makkar</span><a href="#top">Back to top</a></footer>
 <dialog id="focus" aria-label="Project illustrations"><div class="focus-wrap"></div></dialog>
 </body></html>
-

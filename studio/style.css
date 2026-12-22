@@ -29,7 +29,10 @@ nav{gap:36px}
 .pill:hover{background:var(--accent);color:var(--background)}
 #menu{display:none}
 .details{display:grid;grid-template-columns:34% 1fr;padding:60px 0}
-.address{font-size:1.42rem;letter-spacing:-.045em}
+.timeline article{display:grid;grid-template-columns:1fr auto;align-items:baseline;gap:10px 12px}
+.timeline article+article{margin-top:36px}
+.timeline h3,.address{font-size:1.42rem;letter-spacing:-.045em}
+.timeline p{grid-column:1/-1;max-width:70ch}
 small,footer{font-size:.9rem;color:var(--quiet)}
 .address:hover{text-decoration:underline}
 #contact p{margin-top:10px}
@@ -154,7 +157,7 @@ html:has(dialog[open]){overflow:hidden}
 .title{font-size:clamp(1.38rem,5.65vw,1.95rem)}.brief{font-size:1rem;line-height:1.38;margin-top:9px}
 .study{padding:20px 6% 28px;border-radius:0 0 21px 21px}.study:before{left:6%;right:6%}
 .open .toggle{border-radius:21px 21px 0 0}.rows .toggle svg{top:calc(50% - 13px)}.rows .title{font-size:1.33rem}
-.details{display:block;padding:36px 0}.details h2{margin-bottom:24px}.details p{margin-top:10px}.address{font-size:1.26rem}footer{font-size:.79rem}
+.details{display:block;padding:36px 0}.details h2{margin-bottom:24px}.timeline article{display:block}.timeline small{display:block;margin-top:6px}.details p{margin-top:10px}.address{font-size:1.26rem}footer{font-size:.79rem}
 }
 @media(max-width:370px){.social{gap:14px;font-size:.875rem}.section-header h2{font-size:1.65rem}.instrument{gap:4px}.stops{padding-inline:3px}.stops button{width:23px}.address{font-size:1.1rem}}
 @media(prefers-reduced-motion:no-preference){
@@ -162,40 +165,3 @@ html:has(dialog[open]){overflow:hidden}
 @keyframes reveal{from{opacity:0;transform:translateY(-8px)}to{opacity:1;transform:translateY(0)}}
 }
 @media(prefers-reduced-motion:reduce){:root{scroll-behavior:auto}*{transition:none!important}}
-
-
-/* Experience and education share the project cards' title face and surface. */
-.record{padding:clamp(2.25rem,4.2vw,4rem) 0;border-top:1px solid var(--line)}
-.employer,.degrees article{
-  padding:clamp(1.6rem,3.2vw,3rem);
-  background:linear-gradient(124deg,var(--band),transparent 54%),var(--card);
-  border:1px solid var(--edge);border-radius:28px;box-shadow:0 14px 36px var(--shadow)
-}
-.employer{display:grid;grid-template-columns:32% minmax(0,1fr);gap:5%;align-items:start}
-.employer+.employer{margin-top:18px}
-.company{position:sticky;top:calc(var(--bar) + 2rem)}
-.record p{font-size:clamp(1.125rem,1.4vw,1.25rem);line-height:1.6;letter-spacing:-.015em;color:var(--copy);max-width:65ch}
-.record p+p{margin-top:.85em}
-.record strong{color:var(--ink)}
-.record .company p,.record .period{font-size:clamp(1rem,1.2vw,1.125rem);line-height:1.5}
-.record .company p{margin-top:.8rem;color:var(--accent)}
-.record .company p+p{margin-top:.25rem;color:var(--copy);max-width:26ch}
-.record .period{margin-bottom:.55rem;color:var(--accent)}
-.positions section+section{margin-top:2.5rem;padding-top:2.5rem;border-top:1px solid var(--edge)}
-.positions h4{margin:0;font:400 clamp(1.75rem,2.6vw,2.45rem)/1.2 var(--serif);letter-spacing:-.04em;text-wrap:balance}
-.record .discipline{color:var(--ink);font-size:clamp(1.15rem,1.5vw,1.4rem);letter-spacing:-.025em;line-height:1.4;margin-top:.55rem;text-wrap:pretty}
-.degrees{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
-.degrees .discipline{margin-top:1rem}
-.degrees p+p{margin-top:.45rem}
-@media(max-width:800px){
-  .employer,.degrees{display:block}
-  .employer,.degrees article{padding:clamp(1.2rem,5vw,2rem);border-radius:21px}
-  .employer+.employer,.degrees article+article{margin-top:14px}
-  .company{position:static;margin-bottom:1.6rem;padding-bottom:1.4rem;border-bottom:1px solid var(--edge)}
-  .record .title{font-size:clamp(1.8rem,7.45vw,2.35rem)}
-  .positions h4{font-size:clamp(1.5rem,6vw,2rem)}
-  .record p{font-size:1.0625rem;line-height:1.55}
-  .record .period,.record .company p{font-size:1rem}
-  .record .company p+p{max-width:none}
-  .positions section+section{margin-top:1.85rem;padding-top:1.85rem}
-}
